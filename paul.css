@@ -1,0 +1,25 @@
+body {
+    background-color: green;
+    color: rgb(12, 10, 10);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+}
+
+p {
+    font-size: 18px;
+    margin: 20px;
+}
+
+img {
+    max-width: 300px;
+    height: auto;
+}
+
+a {
+    color: yellow;
+    font-weight: bold;
+}
